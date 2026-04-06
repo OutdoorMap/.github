@@ -1,6 +1,6 @@
 # 🌲 Welcome to OutdoorMap/Naturkartan 🗺️
 
-**Empowering adventurers with open-source mapping tools.** We are a community-driven organization building the ultimate tools, datasets, and platforms for outdoor enthusiasts. Whether you are a hiker, mountain biker, trail runner, or overland explorer, **OutdoorMap** provides the geospatial backbone for your next adventure.
+**Empowering adventurers with tools.** We are a company building the ultimate tools, and platforms for outdoor enthusiasts. Whether you are a hiker, mountain biker, trail runner, or overland explorer, **OutdoorMap** provides the geospatial backbone for your next adventure.
 
 ---
 
